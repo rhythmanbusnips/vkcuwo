@@ -1,0 +1,17 @@
+{
+ "model": "v1",
+ "fit_coins": ["BTCUSDT", "ETHUSDT", "ZECUSDT", "SOLUSDT", "HYPEUSDT", "XRPUSDT", "NEARUSDT", "BNBUSDT",
+               "1000PEPEUSDT", "DOGEUSDT", "ENAUSDT", "AKEUSDT"],
+ "fit_end": "2026-11-24",
+ "fit_end_note": "v1 was fitted with the cutoff 2026-11-27, but its data ended on 2026-11-24 01:00 UTC; rows are full days, so the last row was 2026-11-23. Using 2026-11-24 here reproduces it.",
+ "target": "coinalyze",
+ "warm_days": 180,
+ "min_events": 400,
+ "rel": 0.01,
+ "bands": {
+  "L": [[10, 125], [3.5, 125], [1, 30]],
+  "S": [[10, 125], [3.5, 125], [1, 30]]
+ },
+ "hl_prior": "hl_prior.json",
+ "free_groups": [[1, 1.5, 2], [3.5], [6], [10], [17], [30, 50], [85, 125]]
+}

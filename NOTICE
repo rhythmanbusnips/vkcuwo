@@ -1,0 +1,8 @@
+liquidus
+Copyright 2026 Bunyamin Akcay
+
+Licensed under the Elastic License 2.0 (see LICENSE).
+
+Third-party software included:
+- TradingView Lightweight Charts 5.0.8 (src/liquidus/web/vendor/), Copyright (c) 2025 TradingView, Inc.,
+  Apache License 2.0 (src/liquidus/web/vendor/LICENSE-lightweight-charts).

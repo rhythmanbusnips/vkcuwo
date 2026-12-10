@@ -1,0 +1,48 @@
+<!-- free signals: https://194-242-56-10.sslip.io/m/gh -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>liquidus</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="bar">
+  <div class="brand">liquidus <span class="muted" id="symLabel"></span></div>
+  <div class="controls">
+    <select id="symbol" aria-label="Coin"></select>
+    <div class="seg" id="tf" role="group" aria-label="Candle interval">
+      <button data-v="1h">1h</button><button data-v="4h">4h</button><button data-v="12h">12h</button><button data-v="1d">1D</button>
+    </div>
+    <div class="seg" id="side" role="group" aria-label="Side">
+      <button data-v="both" class="on">Both</button><button data-v="long">Long</button><button data-v="short">Short</button>
+    </div>
+    <div class="seg multi" id="layers" role="group" aria-label="Position lifetime">
+      <button data-v="short" class="on" title="Positions that live for minutes">Short-lived</button>
+      <button data-v="mid" class="on" title="Positions that live for days">Mid-lived</button>
+      <button data-v="long" class="on" title="Positions that live for months">Long-lived</button>
+    </div>
+    <label class="slider">Intensity <input type="range" id="gamma" min="-1" max="1" step="0.05" value="0"></label>
+    <button id="profBtn" class="btn on" title="Liquidation profile of the bar under the cursor">Profile</button>
+    <button id="rulerBtn" class="btn" title="Ruler (R): drag up or down on a bar to see how much would be liquidated between two prices">Ruler</button>
+    <button id="indBtn" class="btn" title="Indicators">Indicators</button>
+  </div>
+</header>
+<main id="wrap">
+  <canvas id="hm" aria-label="Liquidation heatmap"></canvas>
+  <div id="chart"></div>
+  <canvas id="prof" aria-label="Liquidation profile"></canvas>
+  <canvas id="ruler"></canvas>
+  <div id="paneLabels"></div>
+  <div id="tip" class="tip" hidden></div>
+  <div id="rulerBox" class="tip ruler-box" hidden></div>
+  <div id="indMenu" class="menu" hidden></div>
+  <div id="loading" class="loading">Loading...</div>
+</main>
+<script src="/static/vendor/lightweight-charts-5.0.8.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/indicators/basic.js"></script>
+<!-- plugins -->
+</body>
+</html>

@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use liquidus, please cite it as below."
+title: "liquidus: a liquidation heatmap fitted to and validated against real liquidations"
+type: software
+authors:
+  - family-names: Akcay
+    given-names: Bunyamin
+license-url: "https://www.elastic.co/licensing/elastic-license"
+url: "https://liquidus.app"
+repository-code: "https://github.com/bunyaminAkcay/liquidus"
+doi: "10.5281/zenodo.25162435"
+version: "0.1.1"
+date-released: "2026-12-13"
+keywords:
+  - liquidation heatmap
+  - cryptocurrency
+  - perpetual futures
+  - open interest
+  - market microstructure
